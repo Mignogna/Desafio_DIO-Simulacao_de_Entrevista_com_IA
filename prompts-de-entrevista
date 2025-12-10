@@ -1,0 +1,182 @@
+Imagem de perfil
+Hoje
+Você disse
+Imagem carregada
+O Copilot disse
+Olá! Vou fazer perguntas sobre a vaga que você está estruturando. Para começar: qual é o título da vaga e qual o propósito principal desse cargo?
+
+
+
+
+
+Editar em uma página
+Você disse
+desenvolvedora frontend junior
+O Copilot disse
+Perfeito, Helena! Agora vamos para a próxima pergunta: qual a senioridade esperada e por quê?
+
+
+
+
+
+Editar em uma página
+Você disse
+enter level ou junior
+O Copilot disse
+Ótimo, Helena! Então a vaga é para alguém em início de carreira (entry level/júnior), o que faz sentido para quem está começando e precisa ganhar experiência prática.
+
+Agora seguimos para a próxima etapa: quais tecnologias, frameworks e práticas são essenciais para essa vaga de desenvolvedora frontend júnior?
+
+
+
+
+
+Editar em uma página
+Você disse
+HTML,CSS,Tailwind, Javascript e React
+O Copilot disse
+Excelente, Helena! Então já temos o stack bem definido: HTML, CSS, Tailwind, JavaScript e React como essenciais para essa vaga.
+
+Agora vamos para a última etapa: quais comportamentos ou atitudes você considera mais valorizados para essa desenvolvedora frontend júnior?
+
+
+
+
+
+Editar em uma página
+Você disse
+Comunicação e dedicação
+O Copilot disse
+Ótimo, Helena! Temos todas as informações necessárias. Antes de eu gerar o resumo analítico da vaga, preciso da sua confirmação: você gostaria que eu consolide agora todos os pontos em um resumo estruturado?
+
+
+
+
+
+Editar em uma página
+Você disse
+Sim
+O Copilot disse
+Aqui está o resumo analítico da vaga de Desenvolvedora Frontend Júnior que estruturamos juntos:
+
+📌 Resumo da Vaga
+Título e Propósito
+Cargo: Desenvolvedora Frontend Júnior
+
+Objetivo: Atuar na construção e manutenção de interfaces web, garantindo usabilidade, responsividade e boa experiência do usuário.
+
+Senioridade
+Nível: Entry Level / Júnior
+
+Justificativa: Voltada para profissionais em início de carreira, com foco em aprendizado prático e desenvolvimento de habilidades técnicas no dia a dia.
+
+Stack Tecnológico
+Essenciais:
+
+HTML – Estruturação de páginas
+
+CSS – Estilização e layout
+
+Tailwind CSS – Framework utilitário para estilização ágil
+
+JavaScript – Lógica e interatividade
+
+React – Criação de componentes e aplicações modernas
+
+Soft Skills
+Comunicação: Clareza ao interagir com equipe e stakeholders
+
+Dedicação: Comprometimento com aprendizado contínuo e entrega de qualidade
+
+🎯 Análise
+Essa vaga é ideal para quem está começando na área de desenvolvimento frontend e busca aplicar fundamentos sólidos em projetos reais. O uso de React e Tailwind indica um ambiente moderno e dinâmico, enquanto a ênfase em comunicação e dedicação mostra que a empresa valoriza tanto o crescimento técnico quanto a colaboração no time.
+
+Helena, você gostaria que eu também sugerisse perguntas de entrevista que poderiam ser feitas para avaliar candidatas a essa vaga?
+
+
+
+
+
+Editar em uma página
+Você disse
+Preciso que você faça uma entrevista comigo para esta vaga.
+O Copilot disse
+Perfeito, Helena! Vamos simular a entrevista para a vaga de Desenvolvedora Frontend Júnior. Eu vou conduzir como se fosse um recrutador técnico, fazendo uma pergunta por vez, e você responde como candidata. No final, eu preparo um feedback analítico sobre sua performance.
+
+Vamos começar:
+
+👉 Pergunta 1: Você poderia me contar um pouco sobre sua experiência com HTML e CSS e como já aplicou esses conhecimentos em projetos ou estudos?
+
+
+
+
+
+Editar em uma página
+Você disse
+Fiz cursos on line sobre o tema e durante o estudo, fiz vários projetos pessoais utilizando estas linguagens, posso dizer que depois de tantos estudos meu nível de conhecimento vai além de uma principiante.
+O Copilot disse
+Muito bom, Helena! Sua resposta mostra iniciativa e prática aplicada, o que é essencial para uma desenvolvedora frontend júnior. O fato de você ter feito projetos pessoais demonstra que não ficou apenas na teoria e buscou consolidar o aprendizado com experiência prática.
+
+👉 Pergunta 2: Você já teve contato com JavaScript e React em seus projetos? Se sim, poderia compartilhar um exemplo de funcionalidade ou componente que você desenvolveu usando essas tecnologias?
+
+
+
+
+
+Editar em uma página
+Você disse
+Já fiz vários projetos utilizando Javascript que faz parte da interatividade do site e o React que também diz respeito à interatividade mas organizada em blocos. Já fiz sites de e-commerce utilizando o Javascript e o React.
+O Copilot disse
+Excelente resposta, Helena! Você conseguiu demonstrar experiência prática com JavaScript e React, além de citar um projeto relevante (e-commerce), o que mostra que já aplicou essas tecnologias em cenários reais e com complexidade interessante. Isso é um ponto muito positivo para uma vaga júnior.
+
+👉 Pergunta 3: Quando você trabalha em equipe, quais atitudes ou comportamentos você considera mais importantes para garantir uma boa colaboração e entrega de resultados?
+
+
+
+
+
+Editar em uma página
+Você disse
+Trabalhar em equipe requer união, troca de informações, respeito pelas ideias divergentes, ajuda mútua.
+O Copilot disse
+Excelente resposta, Helena! Você destacou pontos fundamentais de colaboração: união, comunicação clara, respeito às diferenças e apoio mútuo. Essas atitudes são exatamente o que empresas buscam em profissionais júnior, pois garantem que o aprendizado e a integração ao time sejam mais fluidos.
+
+👉 Pergunta 4 (última da entrevista): Imagine que você está diante de um desafio técnico — por exemplo, um bug difícil de resolver em um componente React. Como você costuma lidar com esse tipo de situação?
+
+
+
+
+
+Editar em uma página
+Você disse
+Como até agora estudei sozinha e já tive vários bugs para contar, posso dizer que a minha atitude foi sem olhar e analisar cada linha de código, ver os resultados de cada situação diferente e não encontrando o erro pedi ajuda à IA e também já fiz várias perguntas à ela sobre coisas que eu não havia entendido.
+O Copilot disse
+Muito bom, Helena! Sua resposta mostra resiliência e método: você começa analisando o código linha por linha, testa hipóteses diferentes e, quando não encontra a solução, busca ajuda externa — seja em IA ou em outras fontes. Isso demonstra que você não desiste facilmente e sabe usar recursos disponíveis para aprender e resolver problemas, o que é uma característica muito valorizada em profissionais júnior.
+
+📊 Feedback da Entrevista Simulada
+Pontos Fortes
+Proatividade no aprendizado: Cursos online e projetos pessoais mostram iniciativa.
+
+Experiência prática: Aplicação de HTML, CSS, JavaScript e React em projetos reais, incluindo e-commerce.
+
+Colaboração: Valoriza comunicação, respeito e união em equipe.
+
+Resolução de problemas: Demonstra paciência, análise detalhada e busca de apoio quando necessário.
+
+Oportunidades de Desenvolvimento
+Experiência em equipe real: Como você estudou sozinha, seria interessante vivenciar projetos colaborativos para fortalecer ainda mais suas soft skills.
+
+Boas práticas de código: Continuar explorando testes automatizados, versionamento com Git e padrões de projeto em React.
+
+Comunicação técnica: Aprimorar a forma de explicar soluções e decisões técnicas para colegas e gestores.
+
+Helena, você se saiu muito bem na entrevista simulada! 🎉
+Quer que eu prepare agora um resumo estilo avaliação de candidata (como se fosse entregue ao recrutador) com base nas suas respostas?
+
+
+
+
+
+
+
+
